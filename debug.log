@@ -1,0 +1,30 @@
+[2026-02-27 11:17:28] Configuration loaded successfully
+[2026-02-27 11:17:28] API request received | "POST"
+[2026-02-27 11:17:28] Starting rephrase | {"tone":"formal","length":691}
+[2026-02-27 11:17:28] Calling Gemini API
+[2026-02-27 11:17:52] JSON decode error | "Syntax error"
+[2026-02-27 11:18:36] Configuration loaded successfully
+[2026-02-27 11:18:36] API request received | "POST"
+[2026-02-27 11:18:36] Starting rephrase | {"tone":"formal","length":260}
+[2026-02-27 11:18:36] Calling Gemini API
+[2026-02-27 11:18:41] API error | {"code":404,"message":"models\/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."}
+[2026-02-27 11:20:16] Configuration loaded successfully
+[2026-02-27 11:20:16] API request received | "POST"
+[2026-02-27 11:20:16] Starting rephrase | {"tone":"formal","length":260}
+[2026-02-27 11:20:16] Calling Gemini API
+[2026-02-27 11:20:17] API error | {"code":404,"message":"models\/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."}
+[2026-02-27 11:21:35] Configuration loaded successfully
+[2026-02-27 11:21:35] API request received | "POST"
+[2026-02-27 11:21:35] Starting rephrase | {"tone":"formal","length":260}
+[2026-02-27 11:21:35] Calling Gemini API
+[2026-02-27 11:21:50] API error | {"code":404,"message":"models\/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."}
+[2026-02-27 11:22:53] Configuration loaded successfully
+[2026-02-27 11:22:53] API request received | "POST"
+[2026-02-27 11:22:53] Starting rephrase | {"tone":"formal","length":260}
+[2026-02-27 11:22:53] Calling Gemini API
+[2026-02-27 11:22:55] API error | {"code":404,"message":"models\/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."}
+[2026-02-27 11:32:11] Configuration loaded successfully
+[2026-02-27 11:32:11] API request received | "POST"
+[2026-02-27 11:32:11] Starting rephrase | {"tone":"formal","length":289}
+[2026-02-27 11:32:11] Calling Gemini API
+[2026-02-27 11:32:16] API error | {"code":404,"message":"models\/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."}
