@@ -16,7 +16,7 @@
 // ============================================
 
 // Get your free API key from: https://ai.google.dev/
-define('GEMINI_API_KEY', 'AIzaSyANxUXARQiY7yURldO1VHUTiicy-1PfZSs');
+define('GEMINI_API_KEY', 'use your api key');
 
 // Gemini API endpoint - Using gemini-1.5-flash (most reliable)
 define('GEMINI_API_URL', 'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent');
